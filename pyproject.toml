@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bundle-audit"
+version = "0.1.0"
+description = "Local static audit of Android APKs and web bundles"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bundle-audit = "bundle_audit.cli:main"
+
+[tool.setuptools]
+packages = ["bundle_audit"]
